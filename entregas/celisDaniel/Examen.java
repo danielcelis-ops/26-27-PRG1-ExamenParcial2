@@ -34,6 +34,14 @@ String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
                 System.out.println(); 
             }
 
+            int indiceActual = mapa[filaCursor][columnaCursor];
+            System.out.println("\nPosición: [" + filaCursor + ", " + columnaCursor + "] | Material actual: " + materiales[indiceActual] + " (" + mosaicos[indiceActual] + ")");
+            System.out.println("Controles: [W/A/S/D] Mover | [E] Cambiar mosaico | [Q] Salir");
+            System.out.print("Acción: ");
+
+            
+            
+
             
             
 

@@ -39,6 +39,25 @@ String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
             System.out.println("Controles: [W/A/S/D] Mover | [E] Cambiar mosaico | [Q] Salir");
             System.out.print("Acción: ");
 
+            String entrada = scanner.nextLine().toUpperCase();
+
+            if (entrada.isEmpty()) continue;
+            char tecla = entrada.charAt(0);
+
+            if (tecla == 'W') {
+                if (filaCursor > 0) filaCursor--;
+            } else if (tecla == 'S') {
+                if (filaCursor < filas - 1) filaCursor++;
+            } else if (tecla == 'A') {
+                if (columnaCursor > 0) columnaCursor--;
+            } else if (tecla == 'D') {
+                if (columnaCursor < columnas - 1) columnaCursor++;
+            } else if (tecla == 'E') {
+                mapa[filaCursor][columnaCursor] = (mapa[filaCursor][columnaCursor] + 1) % mosaicos.length;
+            } else if (tecla == 'Q') {
+                jugando = false;
+            }
+
             
             
 

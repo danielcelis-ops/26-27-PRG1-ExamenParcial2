@@ -17,6 +17,25 @@ String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
         int[][] mapa = new int[filas][columnas];
 
         boolean jugando = true;
+        while (jugando) {
+            limpiarPantalla();
+
+            
+            for (int i = 0; i < filas; i++) {
+                for (int j = 0; j < columnas; j++) {
+                    if (i == filaCursor && j == columnaCursor) {
+                        
+                        System.out.print("<0>"); 
+                    } else {
+                        int tipoMosaico = mapa[i][j];
+                        System.out.print(mosaicos[tipoMosaico]);
+                    }
+                }
+                System.out.println(); 
+            }
+
+            
+            
 
     
         

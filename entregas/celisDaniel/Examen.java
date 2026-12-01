@@ -4,7 +4,7 @@ public class Examen {
     public static void main(String[] args) {
 Scanner scanner = new Scanner(System.in);
 
-String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
+String[] mosaicos = { " .", "[#]", "~~~", "^Y^" };
         String[] materiales = { "suelo", "pared", "agua", "árbol" };
 
         int filas = 15;
